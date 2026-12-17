@@ -1,0 +1,17 @@
+# Research log · PC-6577 multiple separations
+
+All entries are UTC on 2026-12-17.
+
+- 23:17–23:19 — Checked the [ETMC source](https://arxiv.org/abs/1706.03017v4) and [FNAL/MILC source](https://arxiv.org/abs/2212.12648v2), including the archived figures and ancillary descriptions. ETMC states that the covariance for its synthetic tables is available on request. FNAL/MILC describe correlated expansion coefficients in the supplement. These are different from joint resamples of three-point data.
+- 23:18–23:22 — Queried INSPIRE for [citations of ETMC](https://inspirehep.net/literature?q=refersto%3Arecid%3A1604031%20and%20date%20%3E%202023) and [citations of FNAL/MILC](https://inspirehep.net/literature?q=refersto%3Arecid%3A2618219%20and%20date%20%3E%202023), yielding 55 and 73 records respectively. Also checked titles mentioning both semileptonic and lattice (23 hits with date > 2023), charm and lattice, and collaboration names. Looked for new exclusive results in indexed 2025 and 2026 conference material. The [ETMC meeting timetable](https://indico.global/event/16475/sessions/22464/session-timetable.pdf) and [Garofalo slides](https://indico.global/event/16475/contributions/145447/attachments/67160/130134/etmc_2026.pdf) describe an inclusive program including an exclusive $D_s$ channel. [Cassar and Chauhan's Fig. 6](https://arxiv.org/abs/2603.23702) includes charm-like heavy masses in preliminary heavy-to-pion scalar data, without a separate physical continuum $D\to\pi$ vector and scalar pair. [Kellermann et al.](https://arxiv.org/abs/2604.22201) study inclusive $D_s$ on three-flavor ensembles. The [earlier ETMC tensor work](https://arxiv.org/abs/1803.04807) concerns a different current.
+- The [Zenodo search](https://zenodo.org/search?q=%22D-meson%20semileptonic%20decays%22) and additional combinations of charm, lattice, semileptonic and ETMC did not identify the needed record. A [DataCite search](https://api.datacite.org/dois?query=%22ETMC%22%20%22semileptonic%22) found the [inclusive $D_s$ supplement](https://doi.org/10.60507/fk2/vqfykw). Several broader DataCite requests timed out. Some conference indexes were inaccessible, though the ETMC timetable and slide PDFs were readable. The search located neither a new independent four-flavor physical pair nor the required matched multi-separation ETMC correlator release. It is not exhaustive.
+- 23:19–23:21 — Rendered the three panels of Fig. 39 and parsed the PDF drawing paths. Verified all 15 right-hand maxima, then used Figs. 10 and 42 to check the 17-slice traces and posterior values. Verified the source archive download against six member checksums. Compared peak and midpoint estimators. The spatial and scalar definitions share their denominator, suggesting a ratio that isolates differences in the time dependence of the two current insertions.
+- 23:21–23:24 — Enumerated fixed-leg extensions in lattice units and bounded the side contrast with displayed marginal intervals. Checked even steps, reflection averaging, sensitivity to the insertion window and the availability of neighboring separations for Eq. (A3). Rechecked the light and heavy time order against Eqs. (4.4) and (4.5). Plotted both time coordinates and the reflected midpoint independently of the choice of fit normalization.
+
+Reproduction from this directory uses the [parent requirements](../requirements.txt). PyMuPDF is needed only for the optional first command.
+
+```sh
+python -B extract.py
+python -B diagnostic.py
+python -B plot.py
+```

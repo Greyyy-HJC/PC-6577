@@ -1,0 +1,162 @@
+{
+  "observed": {
+    "A60_nearby": {
+      "first": {
+        "p_pi_MeV": 0.0,
+        "s_GeV2": 2.596061,
+        "before": 1.235399,
+        "err_before": 0.0686,
+        "after": 1.439801,
+        "err_after": 0.066699
+      },
+      "second": {
+        "p_pi_MeV": 151.0,
+        "s_GeV2": 2.601712,
+        "before": 1.555601,
+        "err_before": 0.0504,
+        "after": 1.555601,
+        "err_after": 0.0504
+      },
+      "delta_s": 0.005650999999999851,
+      "before": {
+        "split": 0.3202020000000001,
+        "bar_sum": 0.119,
+        "secant": 56.66289152362565,
+        "least_max_shift_L2_h0": 0.1544500000000002,
+        "least_max_shift_L2_h1": 0.0949500000000002,
+        "least_max_shift_L2_h1_padded": 0.09335000000000021
+      },
+      "after": {
+        "split": 0.1157999999999999,
+        "bar_sum": 0.117099,
+        "secant": 20.49194832773013,
+        "least_max_shift_L2_h0": 0.0522490000000001,
+        "least_max_shift_L2_h1": 0.0,
+        "least_max_shift_L2_h1_padded": 0.0
+      }
+    },
+    "A60_opposite": {
+      "151": {
+        "s": 2.510111,
+        "plus": {
+          "p_pi_MeV": 151.0,
+          "s_GeV2": 2.510071,
+          "before": 1.437402,
+          "err_before": 0.030301,
+          "after": 1.501199,
+          "err_after": 0.0329
+        },
+        "zero": {
+          "p_pi_MeV": 151.0,
+          "s_GeV2": 2.510151,
+          "before": 1.050721,
+          "err_before": 0.012161,
+          "after": 1.11683,
+          "err_after": 0.012912
+        },
+        "fminus": [
+          -0.6068756159898905,
+          -0.6032470528482603
+        ],
+        "relative_change": -0.005979088706194791,
+        "H1_equivalent": -0.5882404998894876
+      },
+      "353": {
+        "s": 1.840079,
+        "plus": {
+          "p_pi_MeV": 353.0,
+          "s_GeV2": 1.840052,
+          "before": 1.114601,
+          "err_before": 0.022801,
+          "after": 1.159402,
+          "err_after": 0.025899
+        },
+        "zero": {
+          "p_pi_MeV": 353.0,
+          "s_GeV2": 1.840106,
+          "before": 0.893219,
+          "err_before": 0.011839,
+          "after": 0.944542,
+          "err_after": 0.013714
+        },
+        "fminus": [
+          -0.473964287628955,
+          -0.46000111499560625
+        ],
+        "relative_change": -0.029460389733582337,
+        "H1_equivalent": -0.41576772595979516
+      },
+      "656": {
+        "s": 0.14070549999999998,
+        "plus": {
+          "p_pi_MeV": 656.0,
+          "s_GeV2": 0.140673,
+          "before": 0.617399,
+          "err_before": 0.022799,
+          "after": 0.603601,
+          "err_after": 0.024201
+        },
+        "zero": {
+          "p_pi_MeV": 656.0,
+          "s_GeV2": 0.140738,
+          "before": 0.608108,
+          "err_before": 0.02175,
+          "after": 0.594715,
+          "err_after": 0.022339
+        },
+        "fminus": [
+          -0.260130435611971,
+          -0.248791201253684
+        ],
+        "relative_change": -0.04359057152082513,
+        "H1_equivalent": -0.09789483380843118
+      }
+    },
+    "D30_scalar_fractional_changes": [
+      0.030029110259435443,
+      0.04220709315144,
+      0.040665628934947184,
+      0.045694641226365684
+    ]
+  },
+  "D20_test": {
+    "s": 2.603649508281377,
+    "aq_diagonal": 0.055501470213419675,
+    "abs_Rdiag": 0.7418551480109179,
+    "a_q0": 0.5152166275191877,
+    "a_P0": 0.7013228135578388,
+    "cancellation_H3_over_H1": -0.539689300513063,
+    "twist_D": [
+      0.3321401675634715,
+      0.11071338918782382,
+      0.11071338918782382
+    ],
+    "orientation": {
+      "optimum_largest_squared_component": 2.4430004681646915,
+      "optimum_momentum_ratio": 2.961756551889228,
+      "max_info": 2.1250668067502634,
+      "info_311": 2.1244450515675157,
+      "efficiency_311": 0.99970741852408
+    },
+    "checks": [
+      {
+        "target": 0.1,
+        "abs_H1": 24.08297526481492,
+        "abs_temporal_H1_over_V0": 4.845732107626286,
+        "temporal_fraction_left_for_10pct_V0": 0.020636716553649036,
+        "split_over_abs_Rdiag": 0.21818181818181817,
+        "R_large_over_Rdiag": 0.8545454545454546,
+        "R_small_over_Rdiag": 1.0727272727272728
+      },
+      {
+        "target": 0.4913851265107565,
+        "abs_H1": 118.340158472565,
+        "abs_temporal_H1_over_V0": 23.811206847431773,
+        "temporal_fraction_left_for_10pct_V0": 0.004199703133097842,
+        "split_over_abs_Rdiag": 1.072113003296196,
+        "R_large_over_Rdiag": 0.2852579978025359,
+        "R_small_over_Rdiag": 1.357371001098732
+      }
+    ]
+  }
+}

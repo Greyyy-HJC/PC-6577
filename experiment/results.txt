@@ -1,0 +1,73 @@
+D0e
+ max |reconstructed Nprod - reported|, max |reconstructed err - reported| 2.7743965004583515 1.2668429343713399
+ max |unfolded statistical correlation - A.2| per A.2 mode [0.09946912 0.00065212 0.09946912 0.34738349]
+ max |unfolded statistical correlation - A.5| 0.0006521235699857496
+ max |A.4 - A.6| 0.0
+ max syst correlation, min eigenvalue 1.022 -0.02327125232077861
+D0mu
+ max |reconstructed Nprod - reported|, max |reconstructed err - reported| 1.8698111351604894 1.2301377348292135
+ max |unfolded statistical correlation - A.2| per A.2 mode [0.1124244  0.01848215 0.1124244  0.35431767]
+ max |unfolded statistical correlation - A.5| 0.0015178543316957671
+ max |A.4 - A.6| 0.0
+ max syst correlation, min eigenvalue 1.0 0.06537451158261552
+D+e
+ max |reconstructed Nprod - reported|, max |reconstructed err - reported| 3.3466117480511457 1.696503939468343
+ max |unfolded statistical correlation - A.2| per A.2 mode [0.0014138  0.09989217 0.0014138  0.26471017]
+ max |unfolded statistical correlation - A.5| 0.0014138029128651641
+ max |A.4 - A.6| 0.0
+ max syst correlation, min eigenvalue 1.0 0.01864912968079616
+D+mu
+ max |reconstructed Nprod - reported|, max |reconstructed err - reported| 4.044204065070829 13.977706968472233
+ max |unfolded statistical correlation - A.2| per A.2 mode [0.26175524 0.34475524 0.26175524 0.00224476]
+ max |unfolded statistical correlation - A.5| 0.002244758359636778
+ max |A.4 - A.6| 0.0
+ max syst correlation, min eigenvalue 1.0 0.06173126151455415
+scenario / lattice | dof, chi2_exp, chi2_lat, chi2_total, nominal p, fixed-shape chi2
+electrons 9+9              ETMC       16   35.548   23.339   58.887 8.05096e-07  141.686
+electrons 9+9              FNAL/MILC  16   12.238    0.197   12.436 0.713494   12.690
+D0e 1-9                    ETMC       8   33.290   18.795   52.085 1.62073e-08  109.917
+D0e 1-9                    FNAL/MILC  8    5.801    0.115    5.917 0.656561    6.241
+D+e 1-9                    ETMC       8   13.086    2.364   15.450 0.0509655   31.873
+D+e 1-9                    FNAL/MILC  8    5.627    0.326    5.953 0.652529    6.448
+D0e 1-10                   ETMC       9   38.199   26.167   64.367 1.91575e-10  136.974
+D0e 1-10                   FNAL/MILC  9    6.981    0.076    7.057 0.631151    7.289
+electrons 1-7              ETMC       12   24.636    3.733   28.369 0.00488452   45.721
+electrons 1-7              FNAL/MILC  12   10.336    0.053   10.389 0.581912   10.516
+electrons A.2 stat         ETMC       16   34.788   25.568   60.357 4.55652e-07  153.914
+electrons A.2 stat         FNAL/MILC  16   11.823    0.217   12.040 0.741216   12.332
+electrons rebuilt stat     ETMC       16   35.546   23.347   58.892 8.03399e-07  141.677
+electrons rebuilt stat     FNAL/MILC  16   12.238    0.197   12.435 0.713516   12.690
+electrons PSD syst         ETMC       16   35.546   23.342   58.889 8.04604e-07  141.738
+electrons PSD syst         FNAL/MILC  16   12.237    0.197   12.434 0.713568   12.689
+electrons diagonal syst    ETMC       16   34.568   20.449   55.017 3.53343e-06  135.857
+electrons diagonal syst    FNAL/MILC  16   10.900    0.165   11.065 0.805483   11.283
+electrons stat only        ETMC       16   35.512   24.183   59.696 5.88851e-07  152.675
+electrons stat only        FNAL/MILC  16   12.407    0.210   12.617 0.700507   12.899
+electrons scaled 9+9       ETMC       16   36.215   22.758   58.973 7.78797e-07  137.695
+electrons scaled 9+9       FNAL/MILC  16   13.944    0.350   14.294 0.576821   14.867
+electrons scaled 10+10     ETMC       18   40.518   31.173   71.691 2.33399e-08  169.939
+electrons scaled 10+10     FNAL/MILC  18   15.151    0.162   15.313 0.640341   15.623
+muons 9+9                  ETMC       16   21.370    3.071   24.442 0.0802927   32.622
+muons 9+9                  FNAL/MILC  16   10.632    1.198   11.829 0.755642   14.280
+all 4x9                    ETMC       32   45.696   29.122   74.818 2.77239e-05  174.184
+all 4x9                    FNAL/MILC  32   24.488    0.699   25.187 0.798391   26.970
+all 4x9 PSD syst           ETMC       32   45.695   29.126   74.821 2.77011e-05  174.237
+all 4x9 PSD syst           FNAL/MILC  32   24.487    0.699   25.185 0.798453   26.969
+all 4x10 scaled            ETMC       36   51.722   37.958   89.680 1.78603e-06  209.145
+all 4x10 scaled            FNAL/MILC  36   29.189    0.738   29.927 0.751964   32.401
+mode / lattice | data K, sd, lattice K, sd, min chi2, worst-data sd, worst-syst min chi2, central min group distortion (%)
+D0e ETMC       0.6319314 0.0176821 0.5358603 0.0098053 26.2478 0.0246922 15.0531 4.120
+D0e FNAL/MILC  0.6319314 0.0176821 0.6306610 0.0068441 0.0045 0.0246922 0.0025 0.050
+D+e ETMC       0.6255194 0.0309188 0.5478638 0.0100031 6.3070 0.0547974 2.2010 3.313
+D+e FNAL/MILC  0.6255194 0.0309188 0.6460375 0.0070676 0.4078 0.0547974 0.1336 0.807
+scenario / lattice | minimum chi2 over PSD systematic correlations (numerical)
+(0, 2) ETMC       40.437456
+(0, 2) FNAL/MILC  6.197280
+(0,) ETMC       40.187687
+(0,) FNAL/MILC  3.746394
+smallest eigenvalues, 18-bin systematic correlation and total covariance -0.023366743443850146 6.595022928411862e-05
+ETMC parent curves checked at 31 points, 38 bin integrals checked, max relative error 4.6629367034256575e-15
+ETMC max |chi2 change| fitting both scales explicitly 1.4139800441625994e-12
+FNAL/MILC parent curves checked at 31 points, 38 bin integrals checked, max relative error 4.551914400963142e-15
+FNAL/MILC max |chi2 change| fitting both scales explicitly 1.4566126083082054e-13
+PASS

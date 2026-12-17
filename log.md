@@ -1,0 +1,31 @@
+# PC-6577 · Preliminary comparison of published fits
+
+On 2026-12-17 at 22:49–22:52 UTC, I checked the [problem statement](https://openrsi.foundation/openrsi-physics/#commons/p/PC-6577), the public solution catalog and GitHub issue search. This calculation helps assess feasibility. It does not identify a cause or resolve the problem.
+
+I used the published parameterizations from [ETMC](https://arxiv.org/pdf/1706.03017#page=29), Eqs. (37), (38), (68), (69) and Tables 6–7, and [FNAL/MILC](https://arxiv.org/pdf/2212.12648#page=31), Eqs. (5.19), (5.23), (5.24) and Tables X, XII–XIV. ETMC's covariance columns differ in order from its central-value table. The fit-parameter covariance is available even though the full synthetic-point covariance is by request.
+
+Both curves use the same fixed meson masses from Table X. Each retains its original expansion variable, degree and pole convention. The script propagates the printed parameter covariances to first order within each form factor. It assumes independent collaborations and fixed input masses. It uses neither a joint fit nor raw lattice correlation functions. Grid points are strongly correlated and must not be treated as independent measurements.
+
+Run `python3 compare.py` for the CSV. With NumPy and Matplotlib installed, `python3 compare.py --plot` also creates the figure. Both commands gave identical CSV files. The grid has 301 points in GeV squared, including the physical endpoint. The vector difference first exceeds three combined standard errors on the grid at 2.12. Directly comparing the endpoint entries in Table XIV gives 8.86 combined errors. The reconstructed value is 8.92 with common kinematics, rounded coefficients and linearized propagation. Neither value is a global significance.
+
+A useful next test would refit both inputs with matched pole conventions and truncations, keeping correlations across momentum transfer. The printed curves alone cannot diagnose excited-state contamination.
+
+## Extended analysis · 2026-12-17 UTC
+
+- 22:55–22:59 — Rechecked both lattice form-factor parameterizations against the printed covariance matrices, the FNAL/MILC supplement and the FLAG discussion. Read the ETMC source files for the source–sink separations and the two variants in Fig. 9. Inspected the vector paths, calibrated against labeled ticks, and extracted both uncertainty polygons. No configuration-level correlation functions appeared in those releases.
+- 22:56–23:04 — In parallel, extracted the BESIII 2607.23945v1 rates and correlation tables. The inconsistency between the neutral-electron statistical blocks led to an independent reconstruction using the response matrix. Checked both the published total covariance and alternatives because an entry in the systematic correlation exceeds unity. Tested the three-group curvature, independent normalizations, additional modes and a worst-case covariance envelope. See [experimental details](experiment/README.md) and [numerical output](experiment/results.txt).
+- 23:00–23:02 — Inverted the two-current map, propagated the joint covariance, profiled an arbitrary common rescaling in the native parameter spaces and bracketed the minimum using interval monotonicity. Tested a midpoint ansatz as a scale estimate. The toy numbers in lattice.json refer to the rest-frame endpoint and assume all the gap is due to symmetric transitions. They are separate from the actual Fig. 1 data.
+- 23:02–23:04 — Extracted the ETMC D20.48 matrix-element data from the rotated Fig. 1 PDF. Checked reflection symmetry and retained seven distinct offsets. Constructed two conditional spectra and a sharp same-sign mixture bound. The opposite momenta select the continuum difference form factor. The physical-mass ratio was used only as a benchmark.
+- 23:04–23:08 — Tested the flexibility of the ETMC analytic family. Added two- and three-point lower bounds for fixed denominators and Bernstein upper bounds on the full interval. Independently evaluated the examples on 150,001 points. Verified the current inversion, complex-step derivatives, single-gap linear programs, both explicit witnesses and seven constrained numerical optimizations.
+- 23:09–23:12 — Reproduced the full calculation locally. Added a separate electron-data-only profile for the effective denominator and a numerator extension. Repeated the integrals at doubled quadrature order. Scripts, inputs and assumptions appear in [README.md](README.md) and the linked notes.
+
+The numerical work used Python 3.14.6, NumPy 2.5.5, SciPy 1.18.1 and Matplotlib 3.11.2. PyMuPDF was used only for the optional ETMC figure extraction. This is a partial result for expert review. It supplies no newly simulated lattice data or controlled new continuum estimate.
+
+## Direction of the time dependence and independent reconstruction
+
+On 2026-12-17 from 23:17 UTC, we revisited the time-series evidence, the published experimental bins and the possibility of new public lattice data. The separate logs provide details for [multiple separations](multit/log.md), [direction and Ward tests](joint/log.md), [hypercubic terms](hypercubic/log.md) and [BESIII reconstruction](reconstruction/log.md).
+
+- 23:25–23:29 UTC. Verified the one-leg interval test independently by solving each pairwise intersection, and checked the sign and assumptions of the pion-side Ward bound and the multi-gap separation bound. Compared the finite-time moments with a common-gap rational quotient. Checked that a positive exponential mixture of the quotient deficit is a genuine extra restriction.
+- 23:29–23:32 UTC. Ran the complete offline reproduction script. All six three-current witnesses, independent maximizations, geometric-mean checks, 500 Gaussian resamples and the two quadrature rules passed. Added the normalized comparison table with propagated lattice intercept errors.
+
+The public search did not yield a matching ETMC multiseparation release or the covariance between the plotted time points. No new D20.48 data were acquired. The derived constraints depend on sign, normalization and gap assumptions as described in the notes. The graphical comparisons do not supply a time covariance or independently identify the origin of the discrepancy.

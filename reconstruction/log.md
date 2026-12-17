@@ -1,0 +1,6 @@
+# Reconstruction work log, 2026-12-17 UTC
+
+- 23:17–23:19. Fitted the four BESIII partial-width spectra with a common normalized polynomial expansion. Found weak scalar constraints and sign-changing solutions. Checked the angular definitions and tables in [BESIII v1](https://arxiv.org/pdf/2607.23945v1), including the sign of the blue muon curves in the Fig. 8 source PDF.
+- 23:19–23:22. Extracted the measured asymmetries and both correlation blocks. Combined them with the width likelihood, retaining rates-only and electron-only checks. Computed the ten-model sensitivity range, conditional high-bin predictions and noiseless closure on the two lattice central curves.
+- 23:22–23:24. Evaluated explicit endpoint deformations, including the charged-D last bin in a separate test. Checked hemisphere integration, the analytic Jacobian and quadrature stability. Ran 500 parametric replicates with seed 6577. Repeated extraction of the versioned source and obtained an identical angular JSON hash. The combined offline scripts completed with PASS.
+- 23:24–23:25. Inspected the final figure and documented the interpretation of the band, cross-covariance sensitivity, scalar ambiguity and absence of a dispersive norm prior.
