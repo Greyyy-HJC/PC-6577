@@ -4,20 +4,20 @@ A concrete target is the D20.48 setup of [ETMC Fig. 1](https://arxiv.org/pdf/170
 
 ## Prediction for the change of the spatial midpoint
 
-The entries are fractional increases over the old midpoint. They are outer bounds for families of models and use the original marginal intervals. The default lower bound on the total gap in the large case is 0.40 GeV. It is an illustrative assumption to be checked with two-point and three-point data. No such lower bound is needed for the small case.
+The entries are fractional increases over the old midpoint. The table rounds small-case upper bounds up and large-case lower bounds down to 0.01 percentage point using the [numerical results](separation.csv). They are outer bounds for families of models and use the original marginal intervals. The default lower bound on the total gap in the large case is 0.40 GeV. It is an illustrative assumption to be checked with two-point and three-point data. No such lower bound is needed for the small case.
 
 | New $T/a$ | Old half-width | Maximum fraction excited on both legs | Allowed normalization drift | Small upper | Large lower | Separated by these bounds? |
 |---|---:|---:|---:|---:|---:|---|
-| 32 | 1 bar | 0 | 0 | 8.09% | 11.58% | Yes |
-| 34 | 1 bar | 0 | 0 | 9.57% | 14.57% | Yes |
-| 34 | 1 bar | 25% | 0 | 11.12% | 14.57% | Yes |
+| 32 | 1 bar | 0 | 0 | 8.10% | 11.58% | Yes |
+| 34 | 1 bar | 0 | 0 | 9.58% | 14.57% | Yes |
+| 34 | 1 bar | 25% | 0 | 11.13% | 14.57% | Yes |
 | 34 | 1 bar | 100% | 0 | 14.04% | 14.57% | Barely |
-| 34 | 1 bar | 0 | 1% | 10.72% | 13.43% | Yes |
-| 34 | 1 bar | 25% | 1% | 12.27% | 13.43% | Yes |
-| 34 | 2 bars | 0 | 0 | 13.65% | 11.65% | Inconclusive |
-| 34 | 2 bars | 25% | 1% | 17.67% | 10.53% | Inconclusive |
+| 34 | 1 bar | 0 | 1% | 10.73% | 13.42% | Yes |
+| 34 | 1 bar | 25% | 1% | 12.28% | 13.42% | Yes |
+| 34 | 2 bars | 0 | 0 | 13.66% | 11.64% | Inconclusive |
+| 34 | 2 bars | 25% | 1% | 17.68% | 10.53% | Inconclusive |
 
-At 34 using only offsets inside the original plateau window, the default upper bound weakens to 11.73%. For the full window and one bar, the small and large bounds first separate at a gap floor of 0.2391 GeV. For two bars this becomes 0.4949 GeV. Nonoverlap is conditional on the model and the chosen input boxes. Overlap of outer bounds need not imply existence of spectra attaining those bounds. The calculations have no assigned frequentist coverage.
+At 34 using only offsets inside the original plateau window, the default upper bound weakens to 11.74% after rounding upward. For the full window and one bar, the small and large bounds first separate at a gap floor of approximately 0.2391 GeV. For two bars this becomes approximately 0.4949 GeV. Nonoverlap is conditional on the model and the chosen input boxes. Overlap of outer bounds need not imply existence of spectra attaining those bounds. The calculations have no assigned frequentist coverage.
 
 The observable is $Y_{34}(0)/Y_{26}(0)-1$, with $Y$ the **spatial magnitude**. It differs from the [FNAL/MILC spatial-to-scalar quotient](../multit/README.md) and from a change in the reported plateau fit. For a new measurement report the correlated uncertainty on the ratio, using common configuration blocks at both separations. The default separation between the bounds is about five percentage points. A measurement error of 1.5 percentage points would be substantially smaller than this gap, before accounting for the assumptions above. The wider error boxes and mixed transitions deserve explicit stress tests.
 

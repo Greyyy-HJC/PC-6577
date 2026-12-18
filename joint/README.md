@@ -8,7 +8,7 @@ The [multiple-separation extraction](../multit/README.md) uses [FNAL/MILC Fig. 3
 
 ![The same observations against pion and D propagation times](../multit/legs.png)
 
-The clearest comparison starts at $(t,u)=(6,6)$. Moving to $(6,10)$ increases $Q$ by **30.11%**, while moving to $(10,6)$ changes it by **−0.03%**. These central values extend one propagation time by about 0.485 fm. The two final ratios have the same source–sink separation. The ratio of the final values remains in $[1.276,1.327]$ even when each plotted input is varied separately by twice its displayed error. All legs stay even, and separations 12 and 16 both have the adjacent successors used for averaging. These are averaged correlators. Adjacent times and separations are correlated.
+The clearest comparison starts at $(t,u)=(6,6)$. Moving to $(6,10)$ increases $Q$ by **30.11%**, while moving to $(10,6)$ changes it by **−0.03%**. These central values extend one propagation time by about 0.485 fm. The two final ratios have the same source–sink separation. Varying each plotted input separately by twice its displayed error gives endpoints of approximately 1.276298926 and 1.327220637 for the ratio of the final values. Rounding outward gives $[1.276,1.328]$. All legs stay even, and separations 12 and 16 both have the adjacent successors used for averaging. These are averaged correlators. Adjacent times and separations are correlated.
 
 ### A simultaneous check with no functional fit
 
@@ -28,7 +28,7 @@ as long as the inputs stay positive. A curve depending on $u$ alone can match ev
 | 7 | all five | 8 | 0.225 | 17.20 |
 | 4 | 12, 16 only | 14 | 0.104 | 50.67 |
 
-These are deterministic marginal-error multipliers, **not Gaussian significances**. Adding 0.0005 in plotted units to each interval half-width changes the first row to 0.317 and 51.13. [legs.json](legs.json) gives the binding pairs and an explicit common value in every group. A small multiplier permits a residual pion-time effect. In particular, time dependence common to numerator and denominator could cancel in $Q$.
+The tabulated multipliers are rounded to the nearest displayed digit. They measure feasibility in marginal error boxes and have no Gaussian significance interpretation. Adding 0.0005 in plotted units to each interval half-width changes the first row to 0.317 and 51.13. [legs.json](legs.json) gives the binding pairs and an explicit common value in every group. A small multiplier permits a residual pion-time effect. In particular, time dependence common to numerator and denominator could cancel in $Q$.
 
 ### Why extrapolating the quotient itself can fail
 
@@ -38,10 +38,10 @@ $$
 (L-B)^2\le (L-A)(L-C).
 $$
 
-At two displayed errors the most accommodating choices are the lower endpoints for $A,C$ and upper endpoint for $B$. They are 1.021805, 1.533160 and 1.784191 in time order. Since $A<B<C$ and $2B>A+C$, the condition requires
+At two displayed errors the most accommodating choices are the lower endpoints for $A,C$ and upper endpoint for $B$. Their approximate values in time order are 1.021805, 1.533160 and 1.784191. Since $A<B<C$ and $2B>A+C$, the condition requires
 
 $$
-L\ge B+\frac{(B-A)(C-B)}{2B-A-C}=2.026261.
+L\ge B+\frac{(B-A)(C-B)}{2B-A-C}\simeq 2.026261.
 $$
 
 The independently expanded plotted posterior bands give $L\le2.001828$. First contact for this necessary condition occurs at $h=2.2041$. An additional absolute margin of 0.0005 per plotted input leaves a shortfall of 0.01143. About 0.000956 would close it. The posterior and points need not be independent for the interval argument.
@@ -116,7 +116,7 @@ $$
 
 for $k>0$, and $D=0$ at zero. This follows by subtracting the squared geometric mean from the squared arithmetic mean. Cauchy–Schwarz gives $\sqrt{Z_+Z_-}\ge z$, hence $\bar Z\ge\sqrt{z^2+D^2}$. If $R>\sqrt{x^2+D^2}-\sqrt{z^2+D^2}$, both $Z_\pm+R$ are positive and multiplying the Ward inequalities gives $\mu^2 S_+S_->x^2$, a contradiction. The bound is maximized at either zero or $D_{\max}$. Take the smaller cap across offsets.
 
-At nominal kinematics and one displayed error, this gives **$H\le-0.1909$**, from $k=6$. At two errors the cap is $-0.0710$. A 0.5% unknown multiplicative conversion per displayed magnitude changes the one-error cap to $-0.1453$. Reducing $q$ by 0.010 changes it to $-0.1132$. Thus a hypothetical $H=-0.15$ fails the nominal one-error pion-only condition, yet is not robustly excluded once these uncertainties enter. This explains why a Ward test needs the actual energies, current normalizations, elastic denominators and transition systematics. No physical direction is ruled out for ETMC by the figures alone.
+At nominal kinematics and one displayed error, the active offset $k=6$ gives a cap of approximately $-0.190893681$. Rounding the upper bound toward positive infinity gives **$H\le -0.1908$**. With the same outward rounding, two errors give $H\le -0.0709$. At one error, allowing a 0.5% unknown multiplicative conversion per displayed magnitude gives $H\le -0.1452$, while reducing $q$ alone by 0.010 gives $H\le -0.1132$. Thus a hypothetical $H=-0.15$ fails the nominal one-error pion-only condition, yet is not robustly excluded once these uncertainties enter. This explains why a Ward test needs the actual energies, current normalizations, elastic denominators and transition systematics. No physical direction is ruled out for ETMC by the figures alone.
 
 ## 3. How to discriminate the examples
 

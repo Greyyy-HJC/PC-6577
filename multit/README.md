@@ -22,19 +22,19 @@ Here $R_0$ uses the **scalar** density. The temporal current gives $R_\parallel$
 
 ## Two ways to extend a measurement
 
-For a step $k$ compare $G_D=Q(t,u+k)/Q(t,u)$ and $G_\pi=Q(t+k,u)/Q(t,u)$. Both new points occur at the same $N+k$. Their quotient $C=Q(t,u+k)/Q(t+k,u)$ cancels the starting point exactly. The table covers all available even steps from the nearest midpoint. They preserve the parity of each leg and of the separation.
+For a step $k$ compare $G_D=Q(t,u+k)/Q(t,u)$ and $G_\pi=Q(t+k,u)/Q(t,u)$. Both new points occur at the same $N+k$. Their quotient $C=Q(t,u+k)/Q(t+k,u)$ cancels the starting point exactly. The table covers all available even steps from the nearest midpoint. They preserve the parity of each leg and of the separation. Bracketed intervals in this section are rounded outward from the serialized inputs. Central values and contact multipliers are rounded to the nearest displayed digit.
 
 | Start $(t,u)$ | $N\to N+k$ | $G_D$ | $G_\pi$ | $C$ | $C$ at two displayed bars | $h$ to reach $C=1$ |
 |---|---|---:|---:|---:|---:|---:|
 | (6,6) | 12→14 | 1.1701 | 1.0006 | 1.1694 | [1.151, 1.188] | 20.1 |
-| (6,6) | 12→16 | 1.3011 | 0.9997 | 1.3015 | [1.276, 1.327] | 26.7 |
+| (6,6) | 12→16 | 1.3011 | 0.9997 | 1.3015 | [1.276, 1.328] | 26.7 |
 | (6,7) | 13→17 | 1.2405 | 0.9991 | 1.2415 | [1.213, 1.271] | 18.5 |
-| (7,6) | 13→17 | 1.2987 | 0.9999 | 1.2987 | [1.273, 1.325] | 25.7 |
-| (7,7) | 14→16 | 1.1385 | 0.9996 | 1.1390 | [1.118, 1.161] | 13.7 |
+| (7,6) | 13→17 | 1.2987 | 0.9999 | 1.2987 | [1.272, 1.326] | 25.7 |
+| (7,7) | 14→16 | 1.1385 | 0.9996 | 1.1390 | [1.117, 1.161] | 13.7 |
 
 **Check away from averaging boundaries.** Eq. (A3) uses $N$ and $N+1$. Table I lists no successor for 14 or 17, so the averaging convention at those labels cannot be reconstructed from these sources alone. For the even step **12→16** both successors (13 and 17) are listed. The contrast uses $(6,6)$, $(6,10)$ and $(10,6)$, giving **+30.11%** on the $D$ side and **−0.03%** on the pion side. One can also compare 13→16, where both successors are listed but parity changes. The directional quotients then give 1.196 and 1.240.
 
-For example $(6,7)$ under the 13→17 comparison uses $N=13$ at $t=6$ and $N=17$ at $t=6,10$. For $(7,6)$ the corresponding final insertions are $t=7,11$. At two displayed bars $G_D$ lies in [1.213, 1.268] and [1.274, 1.324], respectively, and $G_\pi$ in [0.984, 1.014] and [0.987, 1.013]. The small pion-side central changes are compatible with zero.
+For example $(6,7)$ under the 13→17 comparison uses $N=13$ at $t=6$ and $N=17$ at $t=6,10$. For $(7,6)$ the corresponding final insertions are $t=7,11$. At two displayed bars $G_D$ lies in [1.213, 1.269] and [1.274, 1.324], respectively, and $G_\pi$ in [0.983, 1.015] and [0.986, 1.014]. The small pion-side central changes are compatible with zero.
 
 **Window check.** Extend all 11 starting pairs with $t,u\ge4$ at $N=12,13$ by $k=4$. Central $G_D$ ranges from 1.155 to 1.479 and $G_\pi$ from 0.9986 to 1.0021. Every $C$ remains above 1.122 at two displayed bars. A shift by an even number of sites preserves staggered oscillation signs, but leaves changing amplitudes from both parities. The pattern localizes dependence on a time coordinate. It does not isolate a particular state or exclude contributions involving both legs.
 
